@@ -1,0 +1,15 @@
+# Java compiled files
+*.class
+
+# IDE
+.idea/
+.vscode/
+
+# Build output
+build/
+out/
+target/
+
+# Temporary files
+*.log
+*.tmp
